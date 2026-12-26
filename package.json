@@ -1,0 +1,57 @@
+{
+  "name": "thailand-visa-calendar",
+  "version": "1.0.0",
+  "description": "Zero-dependency Thailand visa-free stay calculator (30-day & rolling 90/180-day rules) and 78-passport open JSON dataset in ES modules & TypeScript.",
+  "type": "module",
+  "main": "./src/index.mjs",
+  "types": "./index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./index.d.ts",
+      "import": "./src/index.mjs"
+    },
+    "./calendar": "./src/calendar.mjs",
+    "./passports": "./src/passports.mjs",
+    "./data/passports.json": "./data/passports.json"
+  },
+  "files": [
+    "src/",
+    "data/",
+    "index.d.ts",
+    "README.md",
+    "LICENSE"
+  ],
+  "scripts": {
+    "test": "node --test test/*.test.mjs"
+  },
+  "keywords": [
+    "thailand",
+    "thailand-visa",
+    "visa-calculator",
+    "visa-exemption",
+    "visa-free",
+    "tm47",
+    "90-180",
+    "passport",
+    "travel",
+    "expat",
+    "digital-nomad",
+    "calendar",
+    "open-data",
+    "typescript",
+    "zero-dependencies"
+  ],
+  "homepage": "https://thaivisa.net/tools/visa-calculator/",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/ThaiVisa/thailand-visa-calendar.git"
+  },
+  "bugs": {
+    "url": "https://github.com/ThaiVisa/thailand-visa-calendar/issues"
+  },
+  "author": "ThaiVisa.net (https://thaivisa.net/)",
+  "license": "MIT",
+  "engines": {
+    "node": ">=18"
+  }
+}

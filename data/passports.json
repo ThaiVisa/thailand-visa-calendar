@@ -1,0 +1,398 @@
+{
+  "effectiveDate": "2026-09-15",
+  "source": "Thailand Ministry of Foreign Affairs / Royal Thai Embassy (ordinary passports, tourism only)",
+  "maintainer": "https://thaivisa.net/tools/visa-calculator/",
+  "count": 78,
+  "passports": [
+    {
+      "code": "AE",
+      "days": 30,
+      "rolling90In180": false
+    },
+    {
+      "code": "AR",
+      "days": 90,
+      "rolling90In180": false
+    },
+    {
+      "code": "AT",
+      "days": 30,
+      "rolling90In180": false
+    },
+    {
+      "code": "AU",
+      "days": 30,
+      "rolling90In180": false
+    },
+    {
+      "code": "BE",
+      "days": 30,
+      "rolling90In180": false
+    },
+    {
+      "code": "BG",
+      "days": 30,
+      "rolling90In180": false
+    },
+    {
+      "code": "BH",
+      "days": 30,
+      "rolling90In180": false
+    },
+    {
+      "code": "BN",
+      "days": 30,
+      "rolling90In180": false
+    },
+    {
+      "code": "BR",
+      "days": 90,
+      "rolling90In180": false
+    },
+    {
+      "code": "BT",
+      "days": 30,
+      "rolling90In180": false
+    },
+    {
+      "code": "CA",
+      "days": 30,
+      "rolling90In180": false
+    },
+    {
+      "code": "CH",
+      "days": 30,
+      "rolling90In180": false
+    },
+    {
+      "code": "CL",
+      "days": 90,
+      "rolling90In180": false
+    },
+    {
+      "code": "CN",
+      "days": 30,
+      "rolling90In180": true
+    },
+    {
+      "code": "CY",
+      "days": 30,
+      "rolling90In180": false
+    },
+    {
+      "code": "CZ",
+      "days": 30,
+      "rolling90In180": false
+    },
+    {
+      "code": "DE",
+      "days": 30,
+      "rolling90In180": false
+    },
+    {
+      "code": "DK",
+      "days": 30,
+      "rolling90In180": false
+    },
+    {
+      "code": "EE",
+      "days": 30,
+      "rolling90In180": false
+    },
+    {
+      "code": "ES",
+      "days": 30,
+      "rolling90In180": false
+    },
+    {
+      "code": "FI",
+      "days": 30,
+      "rolling90In180": false
+    },
+    {
+      "code": "FJ",
+      "days": 30,
+      "rolling90In180": false
+    },
+    {
+      "code": "FR",
+      "days": 30,
+      "rolling90In180": false
+    },
+    {
+      "code": "GB",
+      "days": 30,
+      "rolling90In180": false
+    },
+    {
+      "code": "GE",
+      "days": 30,
+      "rolling90In180": false
+    },
+    {
+      "code": "GR",
+      "days": 30,
+      "rolling90In180": false
+    },
+    {
+      "code": "HK",
+      "days": 30,
+      "rolling90In180": false
+    },
+    {
+      "code": "HR",
+      "days": 30,
+      "rolling90In180": false
+    },
+    {
+      "code": "HU",
+      "days": 30,
+      "rolling90In180": false
+    },
+    {
+      "code": "ID",
+      "days": 30,
+      "rolling90In180": false
+    },
+    {
+      "code": "IE",
+      "days": 30,
+      "rolling90In180": false
+    },
+    {
+      "code": "IL",
+      "days": 30,
+      "rolling90In180": false
+    },
+    {
+      "code": "IN",
+      "days": 30,
+      "rolling90In180": false
+    },
+    {
+      "code": "IS",
+      "days": 30,
+      "rolling90In180": false
+    },
+    {
+      "code": "IT",
+      "days": 30,
+      "rolling90In180": false
+    },
+    {
+      "code": "JO",
+      "days": 30,
+      "rolling90In180": false
+    },
+    {
+      "code": "JP",
+      "days": 30,
+      "rolling90In180": false
+    },
+    {
+      "code": "KG",
+      "days": 30,
+      "rolling90In180": false
+    },
+    {
+      "code": "KH",
+      "days": 14,
+      "rolling90In180": false
+    },
+    {
+      "code": "KR",
+      "days": 90,
+      "rolling90In180": false
+    },
+    {
+      "code": "KW",
+      "days": 30,
+      "rolling90In180": false
+    },
+    {
+      "code": "KZ",
+      "days": 30,
+      "rolling90In180": true
+    },
+    {
+      "code": "LA",
+      "days": 30,
+      "rolling90In180": false
+    },
+    {
+      "code": "LI",
+      "days": 30,
+      "rolling90In180": false
+    },
+    {
+      "code": "LT",
+      "days": 30,
+      "rolling90In180": false
+    },
+    {
+      "code": "LU",
+      "days": 30,
+      "rolling90In180": false
+    },
+    {
+      "code": "LV",
+      "days": 30,
+      "rolling90In180": false
+    },
+    {
+      "code": "MM",
+      "days": 14,
+      "rolling90In180": false
+    },
+    {
+      "code": "MN",
+      "days": 30,
+      "rolling90In180": false
+    },
+    {
+      "code": "MO",
+      "days": 30,
+      "rolling90In180": false
+    },
+    {
+      "code": "MT",
+      "days": 30,
+      "rolling90In180": false
+    },
+    {
+      "code": "MU",
+      "days": 15,
+      "rolling90In180": false
+    },
+    {
+      "code": "MV",
+      "days": 30,
+      "rolling90In180": false
+    },
+    {
+      "code": "MY",
+      "days": 30,
+      "rolling90In180": false
+    },
+    {
+      "code": "NL",
+      "days": 30,
+      "rolling90In180": false
+    },
+    {
+      "code": "NO",
+      "days": 30,
+      "rolling90In180": false
+    },
+    {
+      "code": "NZ",
+      "days": 30,
+      "rolling90In180": false
+    },
+    {
+      "code": "OM",
+      "days": 30,
+      "rolling90In180": false
+    },
+    {
+      "code": "PE",
+      "days": 90,
+      "rolling90In180": false
+    },
+    {
+      "code": "PH",
+      "days": 30,
+      "rolling90In180": false
+    },
+    {
+      "code": "PL",
+      "days": 30,
+      "rolling90In180": false
+    },
+    {
+      "code": "PT",
+      "days": 30,
+      "rolling90In180": false
+    },
+    {
+      "code": "QA",
+      "days": 30,
+      "rolling90In180": false
+    },
+    {
+      "code": "RO",
+      "days": 30,
+      "rolling90In180": false
+    },
+    {
+      "code": "RU",
+      "days": 30,
+      "rolling90In180": false
+    },
+    {
+      "code": "SA",
+      "days": 30,
+      "rolling90In180": false
+    },
+    {
+      "code": "SC",
+      "days": 15,
+      "rolling90In180": false
+    },
+    {
+      "code": "SE",
+      "days": 30,
+      "rolling90In180": false
+    },
+    {
+      "code": "SG",
+      "days": 30,
+      "rolling90In180": false
+    },
+    {
+      "code": "SI",
+      "days": 30,
+      "rolling90In180": false
+    },
+    {
+      "code": "SK",
+      "days": 30,
+      "rolling90In180": false
+    },
+    {
+      "code": "TL",
+      "days": 30,
+      "rolling90In180": false
+    },
+    {
+      "code": "TR",
+      "days": 30,
+      "rolling90In180": false
+    },
+    {
+      "code": "TW",
+      "days": 30,
+      "rolling90In180": false
+    },
+    {
+      "code": "UA",
+      "days": 30,
+      "rolling90In180": false
+    },
+    {
+      "code": "US",
+      "days": 30,
+      "rolling90In180": false
+    },
+    {
+      "code": "VN",
+      "days": 30,
+      "rolling90In180": false
+    },
+    {
+      "code": "ZA",
+      "days": 30,
+      "rolling90In180": false
+    }
+  ]
+}
