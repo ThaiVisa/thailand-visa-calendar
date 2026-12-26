@@ -1,5 +1,7 @@
 # thailand-visa-calendar
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25668445.svg)](https://doi.org/10.5281/zenodo.25668445)
+
 Zero-dependency JavaScript/TypeScript library and structured 78-passport dataset for calculating Thailand tourist visa-free stays—covering both single-visit limits (14 / 15 / 30 / 90 inclusive days) and the rolling 90-days-in-any-180-days rule.
 
 - **Interactive web calculator:** [ThaiVisa.net Visa-Free Stay Calculator](https://thaivisa.net/tools/visa-calculator/)
