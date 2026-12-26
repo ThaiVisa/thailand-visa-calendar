@@ -1,0 +1,33 @@
+{
+  "title": "Thailand Visa Calendar: Zero-Dependency Stay Calculator and 78-Passport Visa-Free Entry Dataset",
+  "upload_type": "dataset",
+  "description": "<p>Structured open dataset of 78 ordinary-passport tourist visa-free entry issuers for Thailand (14, 15, 30, and 90 inclusive-day stay limits plus rolling 90/180-day bilateral rules, effective 15 September 2026), accompanied by a zero-dependency ES Modules / TypeScript civil-date calculator.</p><p>Maintained by <a href=\"https://thaivisa.net/tools/visa-calculator/\">ThaiVisa.net</a>.</p>",
+  "creators": [
+    {
+      "name": "ThaiVisa.net",
+      "affiliation": "ThaiVisa.net"
+    }
+  ],
+  "license": "MIT",
+  "keywords": [
+    "Thailand",
+    "visa exemption",
+    "immigration policy",
+    "passport dataset",
+    "travel calendar",
+    "open data",
+    "TypeScript"
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "https://thaivisa.net/tools/visa-calculator/",
+      "relation": "isSupplementTo",
+      "resource_type": "software"
+    },
+    {
+      "identifier": "https://jsr.io/@thaivisa/thailand-visa-calendar",
+      "relation": "isIdenticalTo",
+      "resource_type": "software"
+    }
+  ]
+}
