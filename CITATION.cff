@@ -8,7 +8,7 @@ authors:
 repository-code: "https://github.com/ThaiVisa/thailand-visa-calendar"
 url: "https://thaivisa.net/tools/visa-calculator/"
 license: MIT
-version: "1.0.0"
+version: "1.0.1"
 date-released: "2026-12-26"
 keywords:
   - thailand
