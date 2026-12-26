@@ -1,3 +1,4 @@
+// @ts-self-types="../index.d.ts"
 export { calculate } from './calendar.mjs';
 export { limits, rolling, single } from './passports.mjs';
 
