@@ -44,7 +44,7 @@
   "homepage": "https://thaivisa.net/tools/visa-calculator/",
   "repository": {
     "type": "git",
-    "url": "https://github.com/ThaiVisa/thailand-visa-calendar.git"
+    "url": "git+https://github.com/ThaiVisa/thailand-visa-calendar.git"
   },
   "bugs": {
     "url": "https://github.com/ThaiVisa/thailand-visa-calendar/issues"
