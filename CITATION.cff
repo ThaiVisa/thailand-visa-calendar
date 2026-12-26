@@ -1,0 +1,18 @@
+cff-version: 1.2.0
+title: "Thailand Visa Calendar & 78-Passport Visa-Free Entry Dataset"
+message: "If you use this dataset or stay-calculation library in your research, application, or guide, please cite it as below."
+type: dataset
+authors:
+  - name: "ThaiVisa.net"
+    website: "https://thaivisa.net/"
+repository-code: "https://github.com/ThaiVisa/thailand-visa-calendar"
+url: "https://thaivisa.net/tools/visa-calculator/"
+license: MIT
+version: "1.0.0"
+date-released: "2026-12-26"
+keywords:
+  - thailand
+  - visa-exemption
+  - passport-dataset
+  - rolling-90-180
+  - open-data
